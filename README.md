@@ -1,5 +1,7 @@
 # LaTeX Theme
 
+![Typora 2 的 LaTeX Theme 预览，展示双语论文和深色外观](assets/readme/banner.webp)
+
 面向课程论文和实验报告的 Typora 2 中文排版模板。用 Markdown 写作，内置明暗主题、六级标题、三线表、参考文献脚注、双语论文模板和通用课程封面。编辑和导出共用同一套样式。
 
 ## 安装与写作
@@ -12,6 +14,12 @@
 [Typora 主题设置](https://docs.typora.io/guide/themes) · [模板和代码片段](https://docs.typora.io/guide/templates-and-snippets) · [自动编号](https://docs.typora.io/guide/writing-modes#auto-numbering)
 
 「澄川大学」及校徽是封面示例。中英文校名可在插入时直接填写。更换校徽时，替换 `latex-theme/themes/latex/cover-crest.png` 后重新构建即可。
+
+## 效果预览
+
+![同一段论文在浅色和深色外观下的分级标题、公式与三线表](assets/readme/light-dark.webp)
+
+![Typora 导出 PDF 的前两页，左侧是课程论文封面，右侧是含双语摘要和目录的正文](assets/readme/paper.webp)
 
 ## 字体
 
