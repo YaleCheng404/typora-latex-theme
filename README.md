@@ -25,7 +25,9 @@
 
 ## 字体与导出
 
-两版内置 Latin Modern 2.007 的 Roman 和 Mono 字体。中文优先使用系统里已有的家族宋和方正公文系列，缺少时使用系统宋体、黑体等。Linux 可安装 Noto Serif CJK SC 和 Noto Sans CJK SC。
+正文默认 11 pt，在 100% 缩放下约为 14.7 px。想放大文字，可在「设置 → 视图 → 字体」开启「使用自定义字号」。需要一起放大侧边栏和工具栏时，用「视图 → 放大」。[Typora 窗口缩放](https://docs.typora.io/guide/window#zoom)
+
+两版内置 Latin Modern 2.007 的 Roman 和 Mono 字体。中文正文优先使用 Noto Serif SC，再回退到系统宋体等字体。标题优先使用 Noto Sans SC，苹方和微软雅黑也可作为回退字体。Linux 可安装 Noto Serif CJK SC 和 Noto Sans CJK SC。
 
 - PDF 选 A4，上下边距分别设为 18 mm 和 16 mm，左右各 20 mm。Windows Beta 5 未应用边距时，在导出配置的「插入额外内容 (HTML)」中填入 `<style>@page { size: A4; margin: 18mm 20mm 16mm 20mm; }</style>`。
 - HTML 选择带样式的版本。Beta 5 导出的内嵌目录可能无法跳到标题。
