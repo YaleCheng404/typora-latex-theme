@@ -12,7 +12,8 @@ import tomllib
 
 
 ROOT = Path(__file__).resolve().parent
-EXTENSION = ROOT / "yalecheng404.latex"
+EXTENSION = ROOT / "latex-theme"
+EXTENSION_ID = "yalecheng404.latex"
 THEME = "themes/latex"
 FONT_SOURCE = (
     "https://raw.githubusercontent.com/Keldos-Li/typora-latex-theme-fonts/"
@@ -103,10 +104,10 @@ def build(local):
     manifest = json.loads((EXTENSION / manifest_path).read_text(encoding="utf-8"))
     theme = (EXTENSION / config_path).read_text(encoding="utf-8")
     config = tomllib.loads(theme)
-    if manifest["id"] != EXTENSION.name or manifest["contributes"] != {
+    if manifest["id"] != EXTENSION_ID or manifest["contributes"] != {
         "themes": [THEME], "templates": "templates", "snippets": "snippets",
     }:
-        raise ValueError("The extension manifest does not match the package layout.")
+        raise ValueError("The extension manifest does not match the expected ID and package layout.")
     if config["css"] != "theme.css" or sorted(font["src"] for font in config["fonts"]) != [
         f"fonts/{name}" for name in sorted(WESTERN_FONTS)
     ]:

@@ -11,7 +11,7 @@
 
 [Typora 主题设置](https://docs.typora.io/guide/themes) · [模板和代码片段](https://docs.typora.io/guide/templates-and-snippets) · [自动编号](https://docs.typora.io/guide/writing-modes#auto-numbering)
 
-「澄川大学」及校徽是封面示例。中英文校名可在插入时直接填写。更换校徽时，替换主题目录中的 `cover-crest.png` 后重新构建即可。
+「澄川大学」及校徽是封面示例。中英文校名可在插入时直接填写。更换校徽时，替换 `latex-theme/themes/latex/cover-crest.png` 后重新构建即可。
 
 ## 字体
 
