@@ -1,6 +1,6 @@
 # LaTeX Theme
 
-适合用 Typora 写中文课程论文和实验报告。两版共用明暗配色、六级标题、三线表和方括号脚注。
+适合用 Typora 写中文课程论文、文献综述和实验报告。两版共用明暗配色、六级标题、三线表和方括号脚注。
 
 ![同一篇论文在 LaTeX Lite 浅色与深色主题下的排版](assets/store/themes/cover.webp)
 
@@ -23,11 +23,15 @@
 
 ![从 Typora 导出的课程论文封面和双语正文](assets/store/extensions/screenshot.webp)
 
-## 字体与导出
+## 论文版式与阅读缩放
 
-正文默认 11 pt，在 100% 缩放下约为 14.7 px。想放大文字，可在「设置 → 视图 → 字体」开启「使用自定义字号」。需要一起放大侧边栏和工具栏时，用「视图 → 放大」。[Typora 窗口缩放](https://docs.typora.io/guide/window#zoom)
+正文用小四（12 pt）宋体风格常规字，行距为 1.5 倍。题名用二号（22 pt），正文的章、节、小节分别用三号（16 pt）、四号（14 pt）、小四（12 pt），标题用黑体风格粗字。课程或学院另给了模板时，以模板为准。[课程论文格式范例](https://gs.cuc.edu.cn/py/2018/0524/c5007a129261/page.htm) · [文献综述格式范例](https://jgxy.shiep.edu.cn/_upload/article/files/a1/89/87d931d2418a8abbc0f77d3024c2/5d0ecb61-879c-4591-b37b-d9c737c35e60.pdf#page=17)
+
+阅读时先采用系统为显示器建议的缩放，再用 Typora 的「视图 → 放大」或「视图 → 缩小」调整窗口。Windows 可按 `Ctrl+Shift+=` 放大，按 `Ctrl+Shift+-` 缩小。交作业时以导出的 A4 页面核对字号和行距。[Typora 窗口缩放](https://docs.typora.io/guide/window#zoom)
 
 两版内置 Latin Modern 2.007 的 Roman 和 Mono 字体。中文正文优先使用 Noto Serif SC，再回退到系统宋体等字体。标题优先使用 Noto Sans SC，苹方和微软雅黑也可作为回退字体。Linux 可安装 Noto Serif CJK SC 和 Noto Sans CJK SC。
+
+## 导出
 
 - PDF 选 A4，上下边距分别设为 18 mm 和 16 mm，左右各 20 mm。Windows Beta 5 未应用边距时，在导出配置的「插入额外内容 (HTML)」中填入 `<style>@page { size: A4; margin: 18mm 20mm 16mm 20mm; }</style>`。
 - HTML 选择带样式的版本。Beta 5 导出的内嵌目录可能无法跳到标题。

@@ -1,7 +1,6 @@
 from argparse import ArgumentParser
 from hashlib import sha256
 from pathlib import Path
-from shutil import rmtree
 from tempfile import TemporaryDirectory
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 import json
@@ -97,9 +96,15 @@ def build():
         packages = ("latex.typora-extension", "latex-lite.typora-theme")
         package(stage, "extensions", manifest, full, packages[0])
         package(stage, "themes", lite, lite_files, packages[1])
+        previous = stage / "previous-store"
         if store.is_dir():
-            rmtree(store)
-        (stage / "store").replace(store)
+            store.replace(previous)
+        try:
+            (stage / "store").replace(store)
+        except OSError:
+            if previous.is_dir():
+                previous.replace(store)
+            raise
         for filename in packages:
             (stage / filename).replace(DIST / filename)
             print(f"dist/{filename}")
