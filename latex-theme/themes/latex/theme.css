@@ -28,77 +28,6 @@
   font-size: var(--ty-h3-size, 1.25em);
 }
 
-.latex-cover {
-  padding: 18mm 0 10mm;
-  text-align: center;
-}
-
-.latex-cover-university,
-.latex-cover-title {
-  font-family: var(--ty-heading-font, serif);
-  font-weight: 400;
-}
-
-.latex-cover-university {
-  color: var(--theme-cover-ink);
-  font-size: 26pt;
-  line-height: 1.2;
-  letter-spacing: 0.12em;
-  padding-inline-start: 0.12em;
-}
-
-.latex-cover-en,
-.latex-cover-type {
-  color: var(--theme-cover-ink);
-  font-size: 10pt;
-  letter-spacing: 0.14em;
-}
-
-.latex-cover-en {
-  margin-top: 1.5mm;
-  text-transform: uppercase;
-}
-
-.latex-cover-crest {
-  width: 34mm;
-  height: 34mm;
-  margin: 7mm auto 9mm;
-  background: var(--theme-cover-ink);
-  mask: url("cover-crest.png") center / contain no-repeat;
-  clip-path: circle(48%);
-  print-color-adjust: exact;
-}
-
-.latex-cover-title {
-  max-width: 130mm;
-  margin: 2mm auto 0;
-  font-size: 21pt;
-  line-height: 1.35;
-  overflow-wrap: anywhere;
-}
-
-.latex-cover-fields {
-  display: grid;
-  grid-template-columns: max-content minmax(0, 1fr);
-  align-items: baseline;
-  gap: 3mm 6mm;
-  width: min(100%, 94mm);
-  margin: 13mm auto 0;
-  font-size: 11pt;
-  text-align: start;
-}
-
-.latex-cover-fields dt {
-  font-weight: 700;
-}
-
-.latex-cover-fields dd {
-  margin: 0;
-  padding: 0 0.6em 0.2em;
-  border-bottom: 1px solid var(--theme-border);
-  overflow-wrap: anywhere;
-}
-
 :is(.ty-document, .typora-export-content) .md-table {
   box-shadow: 0 -1.2pt var(--theme-table-rule), 0 1.2pt var(--theme-table-rule);
 }
@@ -211,4 +140,77 @@
   .typora-export-content .md-table {
     break-inside: avoid-page;
   }
+}
+
+/* Course paper cover */
+
+.latex-cover {
+  padding: 18mm 0 10mm;
+  text-align: center;
+}
+
+.latex-cover-university,
+.latex-cover-title {
+  font-family: var(--ty-heading-font, serif);
+  font-weight: 400;
+}
+
+.latex-cover-university {
+  color: var(--theme-cover-ink);
+  font-size: 26pt;
+  line-height: 1.2;
+  letter-spacing: 0.12em;
+  padding-inline-start: 0.12em;
+}
+
+.latex-cover-en,
+.latex-cover-type {
+  color: var(--theme-cover-ink);
+  font-size: 10pt;
+  letter-spacing: 0.14em;
+}
+
+.latex-cover-en {
+  margin-top: 1.5mm;
+  text-transform: uppercase;
+}
+
+.latex-cover-crest {
+  width: 34mm;
+  height: 34mm;
+  margin: 7mm auto 9mm;
+  background: var(--theme-cover-ink);
+  mask: url("cover-crest.png") center / contain no-repeat;
+  clip-path: circle(48%);
+  print-color-adjust: exact;
+}
+
+.latex-cover-title {
+  max-width: 130mm;
+  margin: 2mm auto 0;
+  font-size: 21pt;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.latex-cover-fields {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: baseline;
+  gap: 3mm 6mm;
+  width: min(100%, 94mm);
+  margin: 13mm auto 0;
+  font-size: 11pt;
+  text-align: start;
+}
+
+.latex-cover-fields dt {
+  font-weight: 700;
+}
+
+.latex-cover-fields dd {
+  margin: 0;
+  padding: 0 0.6em 0.2em;
+  border-bottom: 1px solid var(--theme-border);
+  overflow-wrap: anywhere;
 }

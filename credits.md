@@ -1,12 +1,8 @@
 # 鸣谢
 
-原版主题由 Keldos-Li 和贡献者维护，论文排版沿用了 Typora-markdown 和 typora-theme-essay_cn 的样式。[原主题](https://github.com/Keldos-Li/typora-latex-theme) · [Typora-markdown](https://github.com/yfzhao20/Typora-markdown) · [typora-theme-essay_cn](https://github.com/du33169/typora-theme-essay_cn)
+YaleCheng404 于 2026 年 12 月 12 日修改了 Keldos-Li 和贡献者的中文论文主题。源码沿用 [GPL-3.0](LICENSE)。原主题使用了 Typora-markdown 和 typora-theme-essay_cn 的样式。Typora 2 版参考了官方的 Academic 和 Han。 [原主题](https://github.com/Keldos-Li/typora-latex-theme) · [Typora-markdown](https://github.com/yfzhao20/Typora-markdown) · [typora-theme-essay_cn](https://github.com/du33169/typora-theme-essay_cn) · [Academic](https://github.com/typora/typora-extensions-and-themes/tree/main/themes/typora.academic) · [Han](https://github.com/typora/typora-extensions-and-themes/tree/main/themes/typora.han)
 
-YaleCheng404 于 2026 年 12 月 12 日将主题、字体与论文模板迁移至 Typora 2。主题源码沿用 [GPL-3.0](LICENSE)。
-
-Typora 2 版按官方主题文档编写，排版参考了 Typora 的 Academic 和 Han 主题。[官方主题文档](https://docs.typora.io/extensions/themes) · [Academic](https://github.com/typora/typora-extensions-and-themes/tree/main/themes/typora.academic) · [Han](https://github.com/typora/typora-extensions-and-themes/tree/main/themes/typora.han)
-
-随包附带的字体来自 Keldos-Li 的字体仓库。Latin Modern 由 Bogusław Jackowski 和 Janusz M. Nowacki 制作，采用 GUST 字体许可。家族宋和方正公文系列用于本机完整包，按原字库授权使用。[字体仓库](https://github.com/Keldos-Li/typora-latex-theme-fonts)
+Bogusław Jackowski 和 Janusz M. Nowacki 制作的 Latin Modern 采用 GUST 字体许可。家族宋和方正公文系列按各自的字体授权使用。 [Latin Modern](https://www.gust.org.pl/projects/e-foundry/latin-modern) · [中文字体来源](https://github.com/Keldos-Li/typora-latex-theme-fonts)
 
 ## Typora-markdown
 
