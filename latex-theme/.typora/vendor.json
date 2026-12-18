@@ -1,26 +1,26 @@
 {
-  "themes/latex/fonts/lmmono10-italic.otf": {
-    "built": "Unmodified OTF file extracted from the GUST Latin Modern 2.007 OpenType archive at https://www.gust.org.pl/projects/e-foundry/latin-modern/download/Latin_Modern-otf-2_007-31_03_2026.zip",
-    "sha256": "b85836a234e898c19cdce32b260b5fe1a250048d7315a8fe5d38aabd1029d0d3"
+  "themes/latex/fonts/paper-mono-italic.woff2": {
+    "built": "GUST Latin Modern 2.007 via scripts/prepare-paper-fonts.py",
+    "sha256": "2007e657aab1ea7d4674df56058ca75212040800cc736a07188e9337ccbd16c2"
   },
-  "themes/latex/fonts/lmmono10-regular.otf": {
-    "built": "Unmodified OTF file extracted from the GUST Latin Modern 2.007 OpenType archive at https://www.gust.org.pl/projects/e-foundry/latin-modern/download/Latin_Modern-otf-2_007-31_03_2026.zip",
-    "sha256": "93dbe7d8918ea67cbfc79ae6f9ff6da39e4dc60dd537cb8bcecc86c7b71f6766"
+  "themes/latex/fonts/paper-mono-regular.woff2": {
+    "built": "GUST Latin Modern 2.007 via scripts/prepare-paper-fonts.py",
+    "sha256": "b71b25f58de91ab28d7c6d916f062d6f89871d1a980a9bc156541ff4de93c1b5"
   },
-  "themes/latex/fonts/lmroman10-bold.otf": {
-    "built": "Unmodified OTF file extracted from the GUST Latin Modern 2.007 OpenType archive at https://www.gust.org.pl/projects/e-foundry/latin-modern/download/Latin_Modern-otf-2_007-31_03_2026.zip",
-    "sha256": "179c69246a2ba9955bd102a885940c68f94f124e4748ad6d66f98555c9f48af1"
+  "themes/latex/fonts/paper-roman-bold.woff2": {
+    "built": "GUST Latin Modern 2.007 via scripts/prepare-paper-fonts.py",
+    "sha256": "b7f0d43f6eb579f4561afc12f0ddcc35d254ac8e188a65de0b79a3a9c86adecd"
   },
-  "themes/latex/fonts/lmroman10-bolditalic.otf": {
-    "built": "Unmodified OTF file extracted from the GUST Latin Modern 2.007 OpenType archive at https://www.gust.org.pl/projects/e-foundry/latin-modern/download/Latin_Modern-otf-2_007-31_03_2026.zip",
-    "sha256": "b3a112282e313b4929022216bce6f01aec052d98718f4189189dc4ef4d69a47f"
+  "themes/latex/fonts/paper-roman-bolditalic.woff2": {
+    "built": "GUST Latin Modern 2.007 via scripts/prepare-paper-fonts.py",
+    "sha256": "bb1cbb07f1dc47ce270a3cb5b70bf91d3ab3b67a8cc3f25afe48eb4fe697b824"
   },
-  "themes/latex/fonts/lmroman10-italic.otf": {
-    "built": "Unmodified OTF file extracted from the GUST Latin Modern 2.007 OpenType archive at https://www.gust.org.pl/projects/e-foundry/latin-modern/download/Latin_Modern-otf-2_007-31_03_2026.zip",
-    "sha256": "1478f83a29e2c3d3e4c4c6f2fda7ebfd87ef42d3c6c6173ab8682a6c135e48fd"
+  "themes/latex/fonts/paper-roman-italic.woff2": {
+    "built": "GUST Latin Modern 2.007 via scripts/prepare-paper-fonts.py",
+    "sha256": "f5a0220d6d7f67b8586cc3db703abd816ec0b0225b55a444457bd939d0ca0b99"
   },
-  "themes/latex/fonts/lmroman10-regular.otf": {
-    "built": "Unmodified OTF file extracted from the GUST Latin Modern 2.007 OpenType archive at https://www.gust.org.pl/projects/e-foundry/latin-modern/download/Latin_Modern-otf-2_007-31_03_2026.zip",
-    "sha256": "c8ba7614bebcc097f28a10087da9c9b102be3bfb22b9cbece4827ddabb00e3a8"
+  "themes/latex/fonts/paper-roman-regular.woff2": {
+    "built": "GUST Latin Modern 2.007 via scripts/prepare-paper-fonts.py",
+    "sha256": "fd1cb1062830454b9306e35d55e8923dd813e713311de2c2c827cd659f52d982"
   }
 }

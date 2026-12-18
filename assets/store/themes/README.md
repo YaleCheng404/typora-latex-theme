@@ -1,5 +1,3 @@
-LaTeX Lite 是写中文课程论文和文献综述用的主题。它与 LaTeX Theme 共用小四（12 pt）常规字、1.5 倍行距和六级标题。浅色和深色都支持三线表与方括号脚注。
+LaTeX Lite 是面向中文论文的 Typora 2 主题。提供明暗外观、三线表、公式和方括号脚注。正文默认五号（10.5 pt）、1.618 倍行距，可在「设置 → 视图」调整纸面和章节编号。
 
-需要 Typora 2.0.0 Beta 5 或更新版本。安装后在「设置 → 视图」选择 LaTeX Lite。包内附有 Latin Modern Roman 和 Mono，中文使用系统字体。
-
-需要双语论文模板或 `/cover` 封面时，可选完整扩展 LaTeX Theme。两版都源自 Keldos-Li 的 LaTeX 论文主题。[原项目](https://github.com/Keldos-Li/typora-latex-theme) · [下载与字体许可](https://github.com/YaleCheng404/typora-latex-theme#readme)
+需要 Typora 2.0.0 Beta 5 或更新版本。随包提供 Paper Roman 和 Paper Mono，中文使用系统字体。[上游主题](https://github.com/Keldos-Li/typora-latex-theme/pull/209) · [使用与许可](https://github.com/YaleCheng404/typora-latex-theme#readme)

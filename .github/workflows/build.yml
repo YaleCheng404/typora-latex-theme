@@ -54,7 +54,7 @@ jobs:
               raise SystemExit(f"Expected tag {expected}")
           PY
       - run: python build.py
-      - uses: softprops/action-gh-release@v3.0.5
+      - uses: softprops/action-gh-release@v3.0.6
         with:
           draft: true
           files: |

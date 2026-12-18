@@ -14,6 +14,17 @@ MANIFEST = "typora-extension.json"
 COVER_SECTION = "/* Course paper cover */"
 
 
+def payload(directory, names):
+    files = {}
+    for name in names:
+        path = directory / name
+        if path.suffix in {".png", ".webp", ".woff2"}:
+            files[name] = path.read_bytes()
+        else:
+            files[name] = path.read_text(encoding="utf-8").encode("utf-8")
+    return files
+
+
 def package(stage, category, manifest, files, filename):
     directory = stage / "store" / category / manifest["id"]
     entries = {
@@ -21,8 +32,7 @@ def package(stage, category, manifest, files, filename):
         MANIFEST: (json.dumps(manifest, ensure_ascii=False, indent=2) + "\n").encode("utf-8"),
     }
     assets = ROOT / "assets" / "store" / category
-    entries["README.md"] = (assets / "README.md").read_text(encoding="utf-8").encode("utf-8")
-    entries.update((name, (assets / name).read_bytes()) for name in ("cover.webp", "screenshot.webp"))
+    entries.update(payload(assets, ("README.md", "cover.webp", "screenshot.webp")))
     store_only = {"screenshot.webp"} if category == "themes" else {"cover.webp", "screenshot.webp"}
     with ZipFile(stage / filename, "w") as archive:
         for name, data in sorted(entries.items()):
@@ -30,7 +40,10 @@ def package(stage, category, manifest, files, filename):
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(data)
             if not name.startswith(".") and name not in store_only:
-                archive.writestr(ZipInfo(name), data, compress_type=ZIP_DEFLATED)
+                entry = ZipInfo(name)
+                entry.create_system = 3
+                entry.external_attr = 0o100644 << 16
+                archive.writestr(entry, data, compress_type=ZIP_DEFLATED)
         if bad_entry := archive.testzip():
             raise ValueError(f"Invalid ZIP member: {bad_entry}")
 
@@ -57,9 +70,10 @@ def build():
         "tags": ["Theme"],
         "contributes": {"themes": [theme]},
     }
+    lite.pop("permissions")
     vendor_path = ".typora/vendor.json"
     vendor = (SOURCE / vendor_path).read_bytes()
-    fonts = {f"{theme}/{font['src']}": (SOURCE / theme / font["src"]).read_bytes() for font in settings["fonts"]}
+    fonts = payload(SOURCE, [f"{theme}/{font['src']}" for font in settings["fonts"]])
     if {name: sha256(data).hexdigest() for name, data in fonts.items()} != {
         name: source["sha256"] for name, source in json.loads(vendor).items()
     }:
@@ -67,21 +81,24 @@ def build():
     shared = {
         **fonts,
         vendor_path: vendor,
-        **{name: (ROOT / name).read_text(encoding="utf-8").encode("utf-8") for name in ("LICENSE", "credits.md")},
+        **payload(ROOT, ("LICENSE", "credits.md")),
+        **payload(SOURCE, [
+            f"{theme}/fonts/{name}" for name in (
+                "GUST-FONT-LICENSE.txt", "LPPL-1.3c.txt", "MANIFEST-LaTeX-Paper.txt",
+            )
+        ]),
     }
-    for name in ("GUST-FONT-LICENSE.txt", "LPPL-1.3c.txt", "NOTICE.md"):
-        path = f"{theme}/fonts/{name}"
-        shared[path] = (SOURCE / path).read_text(encoding="utf-8").encode("utf-8")
+    outline = Path(contributes["detailViews"][0]["entry"]).parent.as_posix()
+    contribution_paths = [f"{outline}/{name}" for name in ("outline.html", "outline.css", "outline.js")]
+    for kind in ("templates", "snippets"):
+        folder = contributes[kind]
+        contribution_paths.extend(f"{folder}/{file.name}" for file in (SOURCE / folder).glob("*.md"))
     full = {
         **shared,
-        f"{theme}/cover-crest.png": (SOURCE / theme / "cover-crest.png").read_bytes(),
+        **payload(SOURCE, [f"{theme}/cover-crest.png", *contribution_paths]),
         config_path: config.encode("utf-8"),
         style_path: style.encode("utf-8"),
     }
-    for kind in ("templates", "snippets"):
-        folder = contributes[kind]
-        for file in (SOURCE / folder).glob("*.md"):
-            full[f"{folder}/{file.name}"] = file.read_text(encoding="utf-8").encode("utf-8")
     lite_files = {
         **shared,
         config_path: lite_config.encode("utf-8"),

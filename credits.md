@@ -1,10 +1,10 @@
 # 鸣谢
 
-YaleCheng404 于 2026 年 12 月 12 日将 Keldos-Li 和贡献者的中文论文主题改编为 Typora 2 版，沿用 GPL-3.0 许可。[原主题](https://github.com/Keldos-Li/typora-latex-theme) · [GPL-3.0](LICENSE)
+主题、编号大纲和字体转换算法基于 Keldos-Li 和贡献者的 Typora 2 实现（`7f7c04a`）。YaleCheng404 的改编自 2026-12-12 起采用 GPL-3.0。[上游实现](https://github.com/Keldos-Li/typora-latex-theme/pull/209) · [GPL-3.0](LICENSE)
 
 原主题沿用了 Typora-markdown 和 typora-theme-essay_cn 的部分样式。Typora 2 版也参考了官方的 Academic 和 Han。[Typora-markdown](https://github.com/yfzhao20/Typora-markdown) · [typora-theme-essay_cn](https://github.com/du33169/typora-theme-essay_cn) · [Academic](https://github.com/typora/typora-extensions-and-themes/tree/main/themes/typora.academic) · [Han](https://github.com/typora/typora-extensions-and-themes/tree/main/themes/typora.han)
 
-随包提供的 Latin Modern 由 Bogusław Jackowski 和 Janusz M. Nowacki 制作，采用 GUST 字体许可。中文回退字体家族宋和方正公文系列各有自己的授权。[Latin Modern](https://www.gust.org.pl/projects/e-foundry/latin-modern) · [中文字体来源](https://github.com/Keldos-Li/typora-latex-theme-fonts)
+Paper Roman 和 Paper Mono 来自 Bogusław Jackowski 和 Janusz M. Nowacki 的 Latin Modern 2.007，采用 GUST 字体许可。[Latin Modern](https://www.gust.org.pl/projects/e-foundry/latin-modern)
 
 ## Typora-markdown
 

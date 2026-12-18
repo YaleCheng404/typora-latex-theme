@@ -1,0 +1,24 @@
+LaTeX Paper Roman and LaTeX Paper Mono are derived from Latin Modern 2.007
+by Bogusław Jackowski and Janusz M. Nowacki on behalf of the TeX Users Groups.
+Copyright 2003–2026 Bogusław Jackowski and Janusz M. Nowacki.
+
+Original collection and manifest:
+https://www.gust.org.pl/projects/e-foundry/latin-modern/download
+Original OpenType archive:
+https://www.gust.org.pl/projects/e-foundry/latin-modern/download/Latin_Modern-otf-2_007-31_03_2026.zip
+SHA-256: 2d8e05083e211ac838a9e306fb5e4856ed37ec15130e185a971e2683a7c5d1a1
+
+lmroman10-regular.otf    → paper-roman-regular.woff2
+lmroman10-italic.otf     → paper-roman-italic.woff2
+lmroman10-bold.otf       → paper-roman-bold.woff2
+lmroman10-bolditalic.otf → paper-roman-bolditalic.woff2
+lmmono10-regular.otf     → paper-mono-regular.woff2
+lmmono10-italic.otf      → paper-mono-italic.woff2
+
+Paper Roman lowers outlines and alignment hints by 75/1000 em and scales
+the face by 17/16 about the baseline. Paper Mono keeps the source metrics.
+Both families are renamed and distributed as WOFF2. The Typora LaTeX Theme
+project maintains these derived faces. GUST provides the original work.
+
+GUST Font License 1.0 and LaTeX Project Public License 1.3c are included.
+The conversion recipe is scripts/prepare-paper-fonts.py in the source repository.
